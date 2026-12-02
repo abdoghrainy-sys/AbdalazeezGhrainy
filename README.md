@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Abdalazeez Ghrainy 👋
+# I'm Abdalazeez Ghrainy 
 
 **Full Stack Developer in the making** 🚀
 
@@ -47,15 +47,9 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=39FF14&background=0D1117&center=true&vCenter=true&width=600&height=60&lines=%24+git+log+--stat;%24+npm+run+dev;%24+console.log(%22Hello%2C+World!%22)" alt="Terminal typing" />
 
-<br />
-
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=39FF14&icon_color=00D9FF&text_color=C9D1D9" alt="GitHub stats" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=39FF14&text_color=C9D1D9" alt="Top languages" />
 
 <br /><br />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=70&section=header&text=%3C%2F%3E%20Code.%20Build.%20Repeat.&fontSize=26&fontColor=00D9FF&fontAlignY=55" alt="Code. Build. Repeat." />
 
 </div>
 <br />
